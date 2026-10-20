@@ -1,5 +1,15 @@
 # Hi, I'm Maksym Veselov 👋
 
+3rd-year Applied Informatics student at UKF Nitra (Slovakia), focused on **C/C++ and Linux systems programming**. Looking for a **junior C/C++ developer role or internship** (part-time alongside studies is fine).
+
+### 🔧 Featured projects
+- [**tinykv**](https://github.com/MAX959954/tinykv) — persistent key-value store in C11: epoll event loop, group-commit WAL, ~77k durable writes/s, survives `kill -9`
+- [**Chat_server**](https://github.com/MAX959954/Chat_server) — event-driven TCP chat server in C11: edge-triggered epoll, backpressure, 1100+ concurrent clients
+- [**download_manager**](https://github.com/MAX959954/download_manager) — multithreaded downloader in C++17/Qt: work-stealing chunk queue, own HTTP/TLS client, up to ~7.8× faster with 8 connections
+- [**my_wireshark**](https://github.com/MAX959954/my_wireshark) — packet sniffer in C/C++: AF_PACKET ring buffer, own BPF filter compiler, fuzz-tested parsers
+
+Every project has CI, ASan/UBSan/TSan runs and automated tests.
+
 ### 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/718825782042034188)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-veselov-b795082bb)
