@@ -10,6 +10,11 @@
 
 Every project has CI, ASan/UBSan/TSan runs and automated tests.
 
+### 🎓 Certifications (Forage job simulations, Oct 2026)
+- **Walmart Global Tech — Advanced Software Engineering** — advanced data structures, software architecture, relational database design
+- **Hewlett Packard Enterprise — Software Engineering** — REST API design & implementation, unit tests
+- **Software Engineering** — .NET backend, React/Redux frontend, test coverage, pull requests
+
 ### 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/718825782042034188)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maksym-veselov-b795082bb)
